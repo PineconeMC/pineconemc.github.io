@@ -2,11 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://pineconemc.ru/</id>
     <title>PineconeMC</title>
-    <updated>2026-03-09T12:11:57.354Z</updated>
+    <updated>2026-12-18T15:40:08.000Z</updated>
     <link rel="self" href="https://pineconemc.ru/feed/feed.xml"/>
     <subtitle>This fork of Prism Launcher adds integrated support for Ely.by accounts</subtitle>
     <logo>https://pineconemc.ru/assets/png/icon_256.png</logo>
     <rights>AGPL-3.0</rights>
+        <entry>
+        <title type="html"><![CDATA[PineconeMC 12.0.0 is out]]></title>
+        <id>https://github.com/PineconeMC/Launcher/releases/tag/12.0.0</id>
+        <link href="https://github.com/PineconeMC/Launcher/releases/tag/12.0.0"/>
+        <updated>2026-12-18T15:40:08.000Z</updated>
+        <summary type="html"><![CDATA[The last version of PineconeMC]]></summary>
+        <content type="html"><![CDATA[
+<p>See Prism Launcher changelogs:
+<a href="https://github.com/PrismLauncher/PrismLauncher/releases/tag/12.0.0">https://github.com/PrismLauncher/PrismLauncher/releases/tag/12.0.0</a></p>
+<p>PineconeMC changes:</p>
+<ul><li>Fixed automatic servers being reset when opening and closing settings</li></ul>
+<p><b>This is the last version of PineconeMC. The project is being discontinued.</b> We recommend switching to <a href="https://freesmlauncher.org">Freesm Launcher</a>. It has identically good support for Ely.by accounts and skins, and has automatic data migration from PineconeMC.</p>
+<p>Thank you for using PineconeMC.</p>
+]]></content>
+    </entry>
         <entry>
         <title type="html"><![CDATA[PineconeMC 11.1.2 is out]]></title>
         <id>https://github.com/ElyPrismLauncher/Launcher/releases/tag/11.1.2</id>
